@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "marketing": [
+    {
+      "title": "Ulta deepens ties to sports culture as NFL’s first beauty retail partner",
+      "link": "https://www.marketingdive.com/news/ulta-deepens-ties-to-sports-culture-as-nfls-first-beauty-retail-partner/876400/",
+      "summary": "The beauty and wellness retailer will activate at Super Bowl 61 and other football events as it looks to build its positioning as a lifestyle brand.",
+      "source": "Marketing Dive"
+    },
+    {
+      "title": "Influencers are changing holiday marketing: What advertisers need to know",
+      "link": "https://www.marketingdive.com/news/influencers-are-changing-holiday-marketing-what-advertisers-need-to-know/876409/",
+      "summary": "Unilever saw the number of influencers it works with globally jump from 20,000 to 500,000 in just two years.",
+      "source": "Marketing Dive"
+    },
     {
       "title": "Sociable: Snapchat expands AI-powered bot assistance to all advertisers",
       "link": "https://www.marketingdive.com/news/sociable-snapchat-expands-ai-powered-bot-assistance-to-all-advertisers/876292/",
@@ -10,7 +22,7 @@
     {
       "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
       "link": "https://www.marketingdive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876209/",
-      "summary": "The effort includes co-branded vehicles that will drive the streets of Los Angeles and a promotion code offering $10 off a ride to a Sally Beauty store.",
+      "summary": "The effort includes co-branded vehicles that will drive the streets of Los Angeles and a promotion offering $10 off a ride to one of the retailer&rsquo;s stores.",
       "source": "Marketing Dive"
     },
     {
@@ -18,49 +30,37 @@
       "link": "https://www.marketingdive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data-report/876282/",
       "summary": "The window into sales data has been resilient, but everything between first interaction and conversion is growing murkier, the IAB found.",
       "source": "Marketing Dive"
-    },
-    {
-      "title": "Abercrombie & Fitch casts real-life ‘Off Campus’ couple for holiday campaign",
-      "link": "https://www.marketingdive.com/news/abercrombie-fitch-casts-real-life-off-campus-couple-for-holiday-campaig/876264/",
-      "summary": "Mika Abdalla and Josh Heuston, two of the stars of the hit Prime Video show, celebrate their first Christmas together in a rom-com-inspired brand video.",
-      "source": "Marketing Dive"
-    },
-    {
-      "title": "Reese’s reimagines Christmas traditions with Peanut Butter Tree farm",
-      "link": "https://www.marketingdive.com/news/reeses-reimagines-christmas-traditions-with-peanut-butter-tree-farm/876208/",
-      "summary": "The Hershey brand is spotlighting its seasonal candy in a campaign that spans episodic social content, creator partnerships and experiential activations.",
-      "source": "Marketing Dive"
     }
   ],
   "design": [
     {
-      "title": "Up to $250 off 3D printers makes the Elegoo Christmas sale even better than Black Friday",
-      "link": "https://www.creativebloq.com/deals/up-to-usd250-off-3d-printers-makes-the-elegoo-christmas-sale-even-better-than-black-friday",
-      "summary": "There are big discounts on FDM and resin printers for beginners and pros alike.",
+      "title": "GTA 6's most interesting ideas aren't entirely its own, here's why it owes a debt to indie game design",
+      "link": "https://www.creativebloq.com/news/gta-6s-most-interesting-ideas-arent-entirely-its-own-heres-why-it-owes-a-debt-to-indie-game-design",
+      "summary": "The biggest and most expensive gaming blockbuster follows in the footsteps of smaller, more experimental games.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Designer rates every Taylor Swift era by its graphic design",
-      "link": "https://www.creativebloq.com/inspiration/designer-rates-every-taylor-swift-era-by-its-graphic-design",
-      "summary": "Designer rates every Taylor Swift era by its graphic design",
+      "title": "This chemical engineer turned advertising art director found his passion in 3D art",
+      "link": "https://www.creativebloq.com/features/this-chemical-engineer-turned-advertising-art-director-found-his-passion-in-3d-art",
+      "summary": "\"Clients don’t care much about creativity anymore,\" Andrej Troha says.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Eurovision Song Contest Asia debuts hynotic brand identity",
-      "link": "https://www.creativebloq.com/news/eurovision-song-contest-asia-debuts-hynotic-brand-identity",
-      "summary": "NOT Wieden+Kennedy’s design is a kaleidoscopic celebration of culture.",
+      "title": "How AI sparked an unlikely resurgence of handwriting fonts",
+      "link": "https://www.creativebloq.com/features/how-ai-sparked-an-unlikely-resurgence-of-handwriting-fonts",
+      "summary": "Monotype’s Jordan Bell discusses the increasing desire for human imperfection.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Everyone's saying the same thing about Spotify Wrapped's Audio Twin feature",
-      "link": "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-spotify-wrappeds-audio-twin-feature",
-      "summary": "Why would you do this to us, Spotify?",
+      "title": "This brand really takes the cookie with its photorealistic logo design",
+      "link": "https://www.creativebloq.com/news/this-brand-really-takes-the-cookie-with-its-photorealistic-logo-design",
+      "summary": "(But is it a little too confusing?)",
       "source": "Creative Bloq"
     },
     {
-      "title": "UV mapping explained: how to make 2D images work with 3D models",
-      "link": "https://www.creativebloq.com/how-to/uv-mapping-explained-how-to-make-2d-images-work-with-3d-models",
-      "summary": "Can UV maps help your 3D model?",
+      "title": "Taylor Swift is her own creative director, and that’s something we can all learn from",
+      "link": "https://www.creativebloq.com/news/taylor-swift-is-her-own-creative-director-and-thats-something-we-can-all-learn-from",
+      "summary": "The world's biggest pop star stays with her ideas throughout the entire process.",
       "source": "Creative Bloq"
     }
   ]
