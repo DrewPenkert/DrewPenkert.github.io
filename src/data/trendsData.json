@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "marketing": [
+    {
+      "title": "Little Caesars deepens NFL sponsorship as it builds global brand platform",
+      "link": "https://www.marketingdive.com/news/little-caesars-deepens-nfl-sponsorship-as-it-builds-global-brand-platform/877055/",
+      "summary": "The multiyear contract renewal gives the value-focused QSR a larger presence at NFL international games, which are also expanding.",
+      "source": "Marketing Dive"
+    },
+    {
+      "title": "Campaign Trail: Dunkin’ brings funky flavor to at-home coffee category",
+      "link": "https://www.marketingdive.com/news/campaign-trail-dunkin-brings-funky-flavor-to-at-home-coffee-category/876855/",
+      "summary": "BBH USA turned the J.M. Smucker brand&rsquo;s sweet-treat flavors into desserts that look good enough to eat in a spot set to a&nbsp;Chaka Khan tune.",
+      "source": "Marketing Dive"
+    },
     {
       "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
       "link": "https://www.marketingdive.com/news/creators-drive-1b-in-sales-on-tiktok-shop-during-black-friday-campaign/876953/",
@@ -18,49 +30,37 @@
       "link": "https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/",
       "summary": "The Unilever personal care line will run a big game spot for the first time in 12 years as it updates its look and introduces new products.",
       "source": "Marketing Dive"
-    },
-    {
-      "title": "CMOs see marketing’s business impact grow. CEOs aren’t so sure.",
-      "link": "https://www.marketingdive.com/news/cmos-see-marketings-business-impact-grow-ceos-arent-so-sure/876840/",
-      "summary": "Under one-third of CMOs surveyed believe budget allocations equip them to face current challenges, while satisfaction with job recognition declined.",
-      "source": "Marketing Dive"
-    },
-    {
-      "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
-      "link": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
-      "summary": "At the retailer&rsquo;s investor day, CMO Jen Wilson spoke about how marketing is key to growing share of the $1 trillion U.S. home improvement market.",
-      "source": "Marketing Dive"
     }
   ],
   "design": [
     {
-      "title": "The best Christmas gifts for creatives on the go",
-      "link": "https://www.creativebloq.com/deals/the-best-christmas-gifts-for-creatives-on-the-go",
-      "summary": "12 presents to buy for any creative who travels or commutes.",
+      "title": "What an artist really wants for Christmas",
+      "link": "https://www.creativebloq.com/deals/what-an-artist-really-wants-for-christmas",
+      "summary": "15 gift ideas for artists chosen by artists, from inspiration to supplies for the year ahead.",
       "source": "Creative Bloq"
     },
     {
-      "title": "The SnowPod metal 3D printer just passed $8.5 million on Kickstarter",
-      "link": "https://www.creativebloq.com/news/the-snowpod-metal-3d-printer-just-passed-usd8-5-million-on-kickstarter",
-      "summary": "It’s only been 2 days since its launch!",
+      "title": "Injustice 3 fixes the biggest design complaint about the series",
+      "link": "https://www.creativebloq.com/news/injustice-3-fixes-the-biggest-design-complaint-about-the-series",
+      "summary": "DC's heroes look like themselves again.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Hilarious Spaceballs 2 trailer reveals the one nostalgic legacy sequel we actually needed",
-      "link": "https://www.creativebloq.com/news/hilarious-spaceballs-2-trailer-reveals-the-one-nostalgic-legacy-sequel-we-actually-needed",
-      "summary": "Forty years later, the sci-fi parody returns… somehow.",
+      "title": "Lady Gaga’s “dark and savage” Witcher 4 character is dividing gamers",
+      "link": "https://www.creativebloq.com/news/lady-gagas-dark-and-savage-witcher-4-character-is-dividing-gamers",
+      "summary": "Mother Monster looks stunning, but is that good for the game ?",
       "source": "Creative Bloq"
     },
     {
-      "title": "Apple Mac Mini M6 review: another speed bump for the littlest member of the family",
-      "link": "https://www.creativebloq.com/reviews/apple-mac-mini-m6-review-another-speed-bump-for-the-littlest-member-of-the-family",
-      "summary": "Apple’s smallest computer is one of its best",
+      "title": "\"Working on a Black Panther franchise was always the dream\" – Uzoma Dunkwu on the character design that won him an Emmy",
+      "link": "https://www.creativebloq.com/inspiration/working-on-a-black-panther-franchise-was-always-the-dream-uzoma-dunkwu-on-the-character-design-that-won-him-an-emmy",
+      "summary": "The artist discusses his work on Marvel's Eyes of Wakanda.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Yes, YouTube has a new font. No, you're not the only one who hates it",
-      "link": "https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it",
-      "summary": "Here's how to get the old font back.",
+      "title": "Don’t wait for the 2027 iPads: Here are 3 reasons why I’d buy an iPad today",
+      "link": "https://www.creativebloq.com/news/dont-wait-for-the-2027-ipads-here-are-3-reasons-why-id-buy-an-ipad-today",
+      "summary": "Apple’s new iPads might be coming soon, but a next Gen upgrade might not be right for you.",
       "source": "Creative Bloq"
     }
   ]
