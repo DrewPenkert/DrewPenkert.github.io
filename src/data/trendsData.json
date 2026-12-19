@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "marketing": [
+    {
+      "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+      "link": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/",
+      "summary": "&ldquo;Hacks&rdquo; scribe Pat Regan, who stars in a new spot aimed at procrastinators, shares his thoughts around using humor to connect with consumers.",
+      "source": "Marketing Dive"
+    },
+    {
+      "title": "Marketing salaries reflect AI premium: What the numbers say",
+      "link": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/",
+      "summary": "AI, smaller talent pools and specialized skills are making offers for marketing jobs more competitive, per research from Robert Half.",
+      "source": "Marketing Dive"
+    },
     {
       "title": "Sociable: TikTok adds AI-powered promotions agent",
       "link": "https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/",
@@ -16,51 +28,39 @@
     {
       "title": "ChatGPT vies for a larger role in consumers’ lives with brand campaign",
       "link": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/",
-      "summary": "&ldquo;Make a Day Do Anything&rdquo; includes two spots that are modeled after movie trailers and position the OpenAI-owned chatbot as a personal helper.",
-      "source": "Marketing Dive"
-    },
-    {
-      "title": "Walmart weds creator network, Connect to turn social content into ads",
-      "link": "https://www.marketingdive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886143/",
-      "summary": "Procter &amp; Gamble is a pilot partner on Walmart Creator for Advertisers, an offering that tries to capitalize on a growing piece of the creator economy.",
-      "source": "Marketing Dive"
-    },
-    {
-      "title": "How Disney’s ‘Avengers: Doomsday’ assembled the world’s mightiest brands",
-      "link": "https://www.marketingdive.com/news/how-disneys-avengers-doomsday-assembled-the-worlds-mightiest-brands/886085/",
-      "summary": "Dunkin&rsquo;, Dave &amp; Busters and Jeep are among the marketers that doubled down on cross-channel partnerships with the superhero blockbuster.",
+      "summary": "&ldquo;Make a Day Do Anything&rdquo; includes two spots created with agency Isle of Any that position the OpenAI-owned chatbot as a personal helper.",
       "source": "Marketing Dive"
     }
   ],
   "design": [
     {
-      "title": "5 games from The Game Awards 2026 that I want to play more of",
-      "link": "https://www.creativebloq.com/news/5-games-from-the-game-awards-2026-that-i-want-to-play-more-of",
-      "summary": "From a new racing game by former Forza Horizon developers to a long-lost RPG finally returning, these are the games I'm most excited to play in 2027.",
+      "title": "What is Frutiger Jolly, the tacky Y2K trend we love to hate",
+      "link": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
+      "summary": "Remember Frutiger Aero? Meet its festive cousin.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Huion’s Christmas sale cuts up to £600 off its best drawing tablets",
-      "link": "https://www.creativebloq.com/deals/huions-christmas-sale-cuts-up-to-gbp600-off-its-best-drawing-tablets",
-      "summary": "The six best UK deals on Huion, from a £209 starter display to a 27-inch tablet with £600 off.",
+      "title": "Netflix viewer numbers could fall off a cliff in 2027 – here's why",
+      "link": "https://www.creativebloq.com/news/netflix-viewer-numbers-could-fall-off-a-cliff-in-2027-heres-why",
+      "summary": "The big hits are over, the best new shows are elsewhere, the ads keep coming. What are we paying for, again?",
       "source": "Creative Bloq"
     },
     {
-      "title": "What agentic AI actually means for creatives",
-      "link": "https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives",
-      "summary": "AI agents can save you time, but is there a creative trade off?",
+      "title": "From Alien to The Witcher, this artist's pencil sketches capture movie and game characters in a different light",
+      "link": "https://www.creativebloq.com/features/from-alien-to-the-witcher-this-artists-pencil-sketches-capture-movie-and-game-characters-in-a-different-light",
+      "summary": "Dive into the sketchbook of Richard Luong, who draws on his most-loved films and TV for creative inspiration.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Inside the artist's sketchbook: Matteo Piana reveals his black-and-white drawings",
-      "link": "https://www.creativebloq.com/features/inside-the-artists-sketchbook-matteo-piana-reveals-his-black-and-white-drawings",
-      "summary": "The Italian artist aims to truly understand his subject before depicting them on paper.",
+      "title": "Disconnect this Christmas with these inspirational analogue gift ideas",
+      "link": "https://www.creativebloq.com/deals/disconnect-this-christmas-with-these-inspirational-analogue-gift-ideas",
+      "summary": "From games to crafts, 15 creative gifts for a digital detox.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Designers should stop being snobby about Cricut, and start having fun!",
-      "link": "https://www.creativebloq.com/news/designers-should-stop-being-snobby-about-cricut-and-start-having-fun",
-      "summary": "The crafters’ favourite deserves a place in your studio too.",
+      "title": "The Tesla Cybercab is causing chaos already",
+      "link": "https://www.creativebloq.com/news/the-tesla-cybercab-is-causing-chaos-already",
+      "summary": "From cats to police escorts, the driverless car has had a rocky first week in Miami.",
       "source": "Creative Bloq"
     }
   ]
