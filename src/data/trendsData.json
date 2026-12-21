@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "marketing": [
+    {
+      "title": "Inside General Mills’ strategy for keeping nostalgic marketing fresh",
+      "link": "https://www.marketingdive.com/news/inside-general-mills-strategy-for-keeping-nostalgic-marketing-fresh/886256/",
+      "summary": "Bringing legacy assets like the &ldquo;Pillsbury Bake-Off&rdquo; into the modern era has entailed mining deeper consumer insights and media experimentation.",
+      "source": "Marketing Dive"
+    },
+    {
+      "title": "How Nestlé built a consumer data hub by itself to fix fragmentation",
+      "link": "https://www.marketingdive.com/news/how-nestle-built-a-consumer-data-hub-by-itself-to-fix-fragmentation/876888/",
+      "summary": "The CPG giant created marketing data architecture that is in-house and privacy-safe, says&nbsp;Mathieu Ovaert, Nestl&eacute;&rsquo;s chief digital officer in Europe.",
+      "source": "Marketing Dive"
+    },
     {
       "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
       "link": "https://www.marketingdive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886280/",
@@ -18,49 +30,37 @@
       "link": "https://www.marketingdive.com/news/sociable-tiktok-adds-ai-powered-promotions-agent/886179/",
       "summary": "The platform&rsquo;s new Promi tool is designed to offer account-specific guidance for advertisers regarding goals, budgets and more.",
       "source": "Marketing Dive"
-    },
-    {
-      "title": "Chipotle helps filmmaker Nathan Fielder fulfill 2013 social media ask",
-      "link": "https://www.marketingdive.com/news/chipotle-helps-filmmaker-nathan-fielder-fulfill-2013-social-media-ask/886111/",
-      "summary": "&ldquo;You Can See Every Gift Card,&rdquo; a riff on Fielder&rsquo;s hit documentary, follows several social media-forward marketing efforts by the chain.",
-      "source": "Marketing Dive"
-    },
-    {
-      "title": "ChatGPT vies for a larger role in consumers’ lives with brand campaign",
-      "link": "https://www.marketingdive.com/news/chatgpt-vies-for-a-larger-role-in-consumers-lives-with-brand-campaign/886102/",
-      "summary": "&ldquo;Make a Day Do Anything&rdquo; includes two spots created with agency Isle of Any that position the OpenAI-owned chatbot as a personal helper.",
-      "source": "Marketing Dive"
     }
   ],
   "design": [
     {
-      "title": "Cinema goes viral for hilarious remake of \"paywalled\" Avengers Doomsday scene",
-      "link": "https://www.creativebloq.com/news/cinema-goes-viral-for-hilarious-remake-of-paywalled-avengers-doomsday-scene",
-      "summary": "Who needs Disney's Infinity Vision?",
+      "title": "Laptops made for creators: keep the creativity flowing with ProArt",
+      "link": "https://www.creativebloq.com/features/laptops-made-for-creators-keep-the-creativity-flowing-with-proart",
+      "summary": "Featuring a Lumina OLED screen and revolutionary AI, power your ambition with a ProArt laptop",
       "source": "Creative Bloq"
     },
     {
-      "title": "5 reasons Apple's new iPad mini is a creative's best friend",
-      "link": "https://www.creativebloq.com/features/5-reasons-apples-new-ipad-mini-is-a-creatives-best-friend",
-      "summary": "It's the perfect match for digital artists.",
+      "title": "Even the London Eye is getting AI slop allegations",
+      "link": "https://www.creativebloq.com/news/even-the-london-eye-is-getting-ai-slop-allegations",
+      "summary": "A new ad has critics claiming it’s “utterly gross”.",
       "source": "Creative Bloq"
     },
     {
-      "title": "I predicted 2026’s biggest graphic design trends. Here’s what I got wrong",
-      "link": "https://www.creativebloq.com/news/i-predicted-2026s-biggest-graphic-design-trends-heres-what-i-got-wrong",
-      "summary": "One year ago, I told you where graphic design was heading. It’s time to mark my own homework.",
+      "title": "The top 5 office chairs of 2026 will have you sitting comfortably",
+      "link": "https://www.creativebloq.com/features/the-top-5-office-chairs-of-2026-will-have-you-sitting-comfortably",
+      "summary": "We've tested 11 ergonomic chairs this year, but these are the only ones we'd recommend.",
       "source": "Creative Bloq"
     },
     {
-      "title": "15 retro gift ideas for a nostalgic Christmas",
-      "link": "https://www.creativebloq.com/deals/15-retro-gifts-that-will-guarantee-christmas-nostalgia",
-      "summary": "Order soon to get delivery in time.",
+      "title": "Rayman has no legs and arms, so Ubisoft’s animators had to get creative",
+      "link": "https://www.creativebloq.com/features/rayman-has-no-knees-elbows-or-shoulders-so-ubisofts-animators-had-to-get-creative",
+      "summary": "Rebuilding a 2D hero for 3D for Rayman Legends Retold meant new rigs, new faces and a lot of cheating.",
       "source": "Creative Bloq"
     },
     {
-      "title": "Ikea's ingenious wardrobe jacket has Ryan Air trembling",
-      "link": "https://www.creativebloq.com/news/ikeas-ingenious-wardrobe-jacket-has-ryan-air-trembling",
-      "summary": "Storage has never looked so fashionable.",
+      "title": "2026 was the year Apple finally became fun again",
+      "link": "https://www.creativebloq.com/news/2026-was-the-year-apple-finally-became-fun-again",
+      "summary": "From the iPhone Duo to the MacBook Neo, Apple finally flipped the hardware script this year.",
       "source": "Creative Bloq"
     }
   ]
