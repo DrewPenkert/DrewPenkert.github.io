@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "marketing": [
     {
       "title": "Crumbl’s new CMO on using the holidays to jump-start a turnaround",
@@ -34,6 +34,24 @@
   ],
   "design": [
     {
+      "title": "The best movie posters of 2026",
+      "link": "https://www.creativebloq.com/features/the-best-movie-posters-of-2026",
+      "summary": "From strange romance to unintentional horror, these are the posters we couldn't forget.",
+      "source": "Creative Bloq"
+    },
+    {
+      "title": "Just unboxed a new 3D printer? These accessories will save you lots of failed prints",
+      "link": "https://www.creativebloq.com/deals/just-unboxed-a-new-3d-printer-these-accessories-will-save-you-lots-of-failed-prints",
+      "summary": "You'll get better results from day one.",
+      "source": "Creative Bloq"
+    },
+    {
+      "title": "Prop designer reveals how Home Alone could have achieved one of its most iconic scenes",
+      "link": "https://www.creativebloq.com/news/prop-designer-reveals-how-home-alone-could-have-achieved-one-of-its-most-iconic-scenes",
+      "summary": "Here's how to recreate it.",
+      "source": "Creative Bloq"
+    },
+    {
       "title": "5 tips to instantly improve your drawing skills",
       "link": "https://www.creativebloq.com/inspiration/5-tips-to-instantly-improve-your-drawing-skills",
       "summary": "Try these handy exercises to get you out of a creative funk.",
@@ -43,24 +61,6 @@
       "title": "How Sainsbury's sleighed Christmas advertising with its stunning flying van stunt",
       "link": "https://www.creativebloq.com/news/how-sainsburys-sleighed-christmas-advertising-with-its-stunning-flying-van-stunt",
       "summary": "This campaign really took off.",
-      "source": "Creative Bloq"
-    },
-    {
-      "title": "The Brother Bellissimo CT1 is compact, quick, quiet and beginner-friendly – as long as you’re happy to work from your phone or tablet",
-      "link": "https://www.creativebloq.com/reviews/the-brother-bellissimo-ct1-is-compact-quick-quiet-and-beginner-friendly-as-long-as-youre-happy-to-work-from-your-phone-or-tablet",
-      "summary": "It's perfect for crafters who want to spend more time creating stickers and decals and less time worrying about settings.",
-      "source": "Creative Bloq"
-    },
-    {
-      "title": "What Santa Claus can teach brands about staying true without standing still",
-      "link": "https://www.creativebloq.com/features/what-santa-claus-can-teach-brands-about-staying-true-without-standing-still",
-      "summary": "There’s a lot to learn from the many faces of St. Nick.",
-      "source": "Creative Bloq"
-    },
-    {
-      "title": "The Christmas supermoon is the perfect chance to see a weird optical illusion",
-      "link": "https://www.creativebloq.com/news/the-christmas-supermoon-is-perfect-chance-to-witness-a-weird-optical-illusion",
-      "summary": "And NASA has an unusual suggestion for how to view it.",
       "source": "Creative Bloq"
     }
   ]
